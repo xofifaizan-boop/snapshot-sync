@@ -8,3 +8,9 @@ instead of syncing from genesis.
 
 Checksums are written next to every archive and `verify.sh` refuses to publish an
 archive whose height is behind the current finalized head.
+
+## Pruning
+
+    ./prune.sh /srv/snapshots 3
+
+Three retained, newest wins.
